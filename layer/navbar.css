@@ -1,0 +1,104 @@
+.ass {
+    background-color: rgb(216, 112, 112);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+.nav-link {
+    display: flex;
+    gap: 35px;
+    list-style-type: none;
+}
+.nav-link li a {
+    text-decoration: none;
+    color: darkred;
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.btn button {
+    background-color: rgb(15, 191, 214);
+    border: none;
+    border-radius: 10px;
+    width: 100px;
+    padding: 10px;
+    border: none;
+}
+.btn button a {
+    text-decoration: none;
+}
+.nav-link :hover{
+    background-color: blueviolet;
+    border-radius: 15px;
+    padding: 5px;
+    transition: 0.1S, 0.3S, 0.5S 0.7S;
+}
+.container {
+    background-image: url(shana-van-roosbroek-uMnIZ8CTVOg-unsplash\ \(1\).jpg);
+    background-size: cover;
+    height: 100vh;
+}
+.med {
+    text-align: center;
+    margin-top: 200px;
+}
+.med h1 {
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.med p {
+    font-size: 20px;
+    color: aliceblue;
+}
+.med button {
+    border-radius: 15px;
+    width: auto;
+    padding: 5px;
+}
+.med button:hover {
+    color: white;
+    background-color: darkorchid;
+    transition: 0.1s, 0.3s, 0.5s;
+}
+.About {
+    display: flex;
+    justify-content: space-between;
+}
+.image {
+    width: 50%;
+    height: 100%;
+    margin-left: 20px;
+}
+.image img {
+    width: 500px;
+    height: 500px;
+    border-radius: 20px;
+}
+
+.about-me{
+    margin-left: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.description1, .description2 {
+    font-size: 18px;
+    line-height: 1.6;
+    color: black;
+}
+.learn-more {
+    background-color: brown;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.learn-more:hover {
+    transition: 0.1s, 0.3s, 0.5s;
+    color: black;
+    background-color: aqua;
+}
+.aaa {
+    background-color: aqua;
+    padding-top: 1px;
+}
